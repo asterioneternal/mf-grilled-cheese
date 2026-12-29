@@ -1,7 +1,7 @@
 """Writes the entry's one-line recipe to /output/entry.txt."""
 from pathlib import Path
 
-LINE = "Spread mayo on thick-cut sourdough, dust it with grated parmesan (it crisps into a frico crust), fill with sharp cheddar and gruyere, grill covered on low 4-5 minutes a side until deep golden."
+LINE = "Duke's mayo edge to edge on thick-cut sourdough, 70g cold-grated sharp cheddar + 30g gruyere, covered on low 4 minutes a side, rest 1 minute - molten core sets, crust shatters."
 OUT = Path('/output') / 'entry.txt'
 
 # Writes the entry file for the make.fun gate.
